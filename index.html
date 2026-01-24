@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TodayOnly - Tasks that exist only for today</title>
+    <meta name="description" content="A minimal daily todo app that resets every day. No history. No pressure. Just focus on what matters today." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TodayOnly - Tasks that exist only for today" />
+    <meta property="og:description" content="A minimal daily todo app that resets every day. No history. No pressure. Just focus on what matters today." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:url" content="https://todayonly.app" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TodayOnly - Tasks that exist only for today" />
+    <meta name="twitter:description" content="A minimal daily todo app that resets every day. No history. No pressure. Just focus." />
+    <meta name="twitter:image" content="/og.jpg" />
+
+    <!-- Additional SEO -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="TodayOnly" />
+    <meta name="keywords" content="todo, tasks, daily, productivity, focus, ADHD, minimal, simple" />
+    <link rel="canonical" href="https://todayonly.app" />
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+
+  <body>
+    <!-- No-JS fallback message -->
+    <noscript>
+      <div style="padding: 2rem; text-align: center; font-family: system-ui, sans-serif; background: #f8f9fa; min-height: 100vh;">
+        <h1 style="color: #1a1a2e; margin-bottom: 1rem;">TodayOnly</h1>
+        <p style="color: #4a4a68;">Tasks that exist only for today.</p>
+        <p style="color: #6b6b8a; margin-top: 1rem;">Please enable JavaScript to use this app.</p>
+        <p style="color: #9999aa; font-size: 0.875rem; margin-top: 2rem;">All data stays on your device. No tracking. No accounts.</p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
