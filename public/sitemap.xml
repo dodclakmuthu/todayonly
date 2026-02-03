@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://todayonly.dclakmuthu.xyz/</loc>
+    <lastmod>2026-02-03T18:24:59.616Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1</priority>
+  </url>
+  <url>
+    <loc>https://todayonly.dclakmuthu.xyz/404</loc>
+    <lastmod>2026-02-03T18:24:59.616Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.1</priority>
+  </url>
+</urlset>
