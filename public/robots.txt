@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://todayonly.dclakmuthu.xyz/sitemap.xml
